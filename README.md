@@ -66,4 +66,4 @@ Click the button below to deploy:
 
 ---
 
-**Made with ❤️ using Claude Code**
+
